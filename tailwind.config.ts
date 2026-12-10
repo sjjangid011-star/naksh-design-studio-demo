@@ -22,24 +22,27 @@ const config: Config = {
         wa: "#25D366",
       },
       fontFamily: {
-        sans: ["var(--font-hanken)", "system-ui", "sans-serif"],
+        sans: ["var(--font-plus-jakarta)", "system-ui", "sans-serif"],
+        body: ["var(--font-plus-jakarta)", "system-ui", "sans-serif"],
+        heading: ["var(--font-newsreader)", "Georgia", "serif"],
+        serif: ["var(--font-newsreader)", "Georgia", "serif"],
       },
       fontSize: {
         display: [
           "clamp(2.5rem, 1.386rem + 4.571vw, 5.5rem)",
-          { lineHeight: "1.02", letterSpacing: "-0.02em", fontWeight: "500" },
+          { lineHeight: "1.02", letterSpacing: "-0.025em", fontWeight: "400" },
         ],
         "h1-inner": [
           "clamp(2.25rem, 1.6rem + 2.667vw, 4rem)",
-          { lineHeight: "1.06", letterSpacing: "-0.02em", fontWeight: "500" },
+          { lineHeight: "1.06", letterSpacing: "-0.02em", fontWeight: "400" },
         ],
         h2: [
           "clamp(1.75rem, 1.379rem + 1.524vw, 2.75rem)",
-          { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "500" },
+          { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "400" },
         ],
         statement: [
           "clamp(1.5rem, 1.221rem + 1.143vw, 2.25rem)",
-          { lineHeight: "1.28", letterSpacing: "-0.015em", fontWeight: "400" },
+          { lineHeight: "1.32", letterSpacing: "-0.015em", fontWeight: "400" },
         ],
         h3: [
           "clamp(1.25rem, 1.157rem + 0.381vw, 1.5rem)",

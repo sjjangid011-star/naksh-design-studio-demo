@@ -26,9 +26,17 @@ export function TextLink({
       <span>{children}</span>
       <span
         aria-hidden="true"
-        className="inline-block transition-transform duration-150 md:group-hover:translate-x-1"
+        className="inline-flex items-center transition-transform duration-150 md:group-hover:translate-x-1"
       >
-        →
+        <svg viewBox="0 0 16 16" fill="none" className="h-4 w-4">
+          <path
+            d="M3 8h10m0 0L9.5 4.5M13 8l-3.5 3.5"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
       </span>
     </>
   );

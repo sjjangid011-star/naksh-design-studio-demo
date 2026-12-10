@@ -14,8 +14,19 @@
   body {
     background-color: #F4F2EE;
     color: #161513;
+    font-family: var(--font-plus-jakarta), system-ui, sans-serif;
     overflow-x: clip;
     font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-newsreader), Georgia, serif;
+    font-optical-sizing: auto;
   }
 
   ::selection {

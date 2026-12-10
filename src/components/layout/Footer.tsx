@@ -25,7 +25,7 @@ export function Footer() {
 
           {/* Block 2: Pages */}
           <div className="lg:col-span-2">
-            <h3 className="text-[14px] font-medium text-line">Pages</h3>
+            <h3 className="text-[18px] font-medium leading-tight text-line">Pages</h3>
             <ul className="mt-3 space-y-1">
               {siteConfig.navLinks.map((item) => (
                 <li key={item.href}>
@@ -42,7 +42,7 @@ export function Footer() {
 
           {/* Block 3: Contact */}
           <div className="lg:col-span-3">
-            <h3 className="text-[14px] font-medium text-line">Contact</h3>
+            <h3 className="text-[18px] font-medium leading-tight text-line">Contact</h3>
             <dl className="mt-4 space-y-4 text-[16px]">
               <div>
                 <dt className="text-[13px] text-line">Phone</dt>
@@ -112,7 +112,7 @@ export function Footer() {
 
           {/* Block 4: Hours */}
           <div className="lg:col-span-2">
-            <h3 className="text-[14px] font-medium text-line">Hours</h3>
+            <h3 className="text-[18px] font-medium leading-tight text-line">Hours</h3>
             <div className="mt-4 space-y-4 text-[16px]">
               <div>
                 <Placeholder

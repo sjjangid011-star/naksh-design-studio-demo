@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Hanken_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import Script from "next/script";
 import "./globals.css";
 import { siteConfig, withBasePath } from "@/lib/siteConfig";
@@ -10,11 +10,30 @@ import { MobileActionBar } from "@/components/layout/MobileActionBar";
 import { Footer } from "@/components/layout/Footer";
 import { MotionProvider } from "@/components/ui/MotionProvider";
 
-const hankenGrotesk = Hanken_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const newsreader = localFont({
+  src: [
+    {
+      path: "./fonts/newsreader/Newsreader-Variable.woff2",
+      weight: "400 600",
+      style: "normal",
+    },
+  ],
   display: "swap",
-  variable: "--font-hanken",
+  adjustFontFallback: "Times New Roman",
+  variable: "--font-newsreader",
+});
+
+const plusJakartaSans = localFont({
+  src: [
+    {
+      path: "./fonts/plus-jakarta-sans/PlusJakartaSans-Variable.woff2",
+      weight: "400 700",
+      style: "normal",
+    },
+  ],
+  display: "swap",
+  adjustFontFallback: "Arial",
+  variable: "--font-plus-jakarta",
 });
 
 export const viewport: Viewport = {
@@ -74,8 +93,11 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en-IN" className={hankenGrotesk.variable}>
-      <body className="font-sans bg-paper text-ink antialiased">
+    <html
+      lang="en-IN"
+      className={`${newsreader.variable} ${plusJakartaSans.variable}`}
+    >
+      <body className="font-body bg-paper text-ink antialiased">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:rounded-control focus:bg-ink focus:px-4 focus:py-3 focus:text-[16px] focus:font-medium focus:text-paper"
